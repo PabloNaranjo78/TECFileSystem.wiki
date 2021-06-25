@@ -32,3 +32,4 @@ Este algoritmo reordena los elementos de una lista del menor al mayor, para esto
 
 ## Huffman Code
 
+El algoritmo de Huffman permite realizar la compresión de mensajes, para ello organiza los caracteres que se encuentran en el mensaje, de menor a mayor, según la cantidad de veces que se encuentra repetido cada uno, cada uno se encuentra contenido en un nodo, luego forma un árbol con los primeros 2 nodos, sustituyendo el nodo raíz de este árbol en lugar de los 2 elementos seleccionados y reordenándolo, para luego repetir el proceso hasta que se haya formado un único árbol binario, además también codifica cada uno de los caracteres según su posición en el árbol.
